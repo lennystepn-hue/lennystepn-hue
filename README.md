@@ -19,7 +19,7 @@
 
 <div align="center">
 
-<img src="assets/player.svg" alt="Player card: level 25, score 3242, active on 122 days in the last year" width="900">
+<img src="assets/player.svg" alt="Player card: level 25, score 3246, active on 123 days in the last year" width="900">
 
 </div>
 
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<img src="assets/grid.svg" alt="Contribution map: 3242 contributions in the last year, active on 122 days" width="900">
+<img src="assets/grid.svg" alt="Contribution map: 3246 contributions in the last year, active on 123 days" width="900">
 
 </div>
 
