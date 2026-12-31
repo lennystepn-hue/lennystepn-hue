@@ -35,9 +35,9 @@
 
 <div align="center">
 
-<img src="assets/select.svg" alt="Featured projects: schichtplaner, openclippy, night-train, butlr-openclaw-platform, clawshield, zack" width="900">
+<img src="assets/select.svg" alt="Featured projects: schichtplaner, night-train, openclippy, butlr-openclaw-platform, clawshield, zack" width="900">
 
-**▶ PLAY** &nbsp;&nbsp; [`schichtplaner`](https://github.com/lennystepn-hue/schichtplaner) · [`openclippy`](https://github.com/lennystepn-hue/openclippy) · [`night-train`](https://github.com/lennystepn-hue/night-train) · [`butlr-openclaw-platform`](https://github.com/lennystepn-hue/butlr-openclaw-platform) · [`clawshield`](https://github.com/lennystepn-hue/clawshield) · [`zack`](https://github.com/lennystepn-hue/zack)
+**▶ PLAY** &nbsp;&nbsp; [`schichtplaner`](https://github.com/lennystepn-hue/schichtplaner) · [`night-train`](https://github.com/lennystepn-hue/night-train) · [`openclippy`](https://github.com/lennystepn-hue/openclippy) · [`butlr-openclaw-platform`](https://github.com/lennystepn-hue/butlr-openclaw-platform) · [`clawshield`](https://github.com/lennystepn-hue/clawshield) · [`zack`](https://github.com/lennystepn-hue/zack)
 
 <sub>All 27 public repositories → [github.com/lennystepn-hue?tab=repositories](https://github.com/lennystepn-hue?tab=repositories)</sub>
 
